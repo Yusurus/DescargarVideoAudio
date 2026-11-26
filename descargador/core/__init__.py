@@ -1,0 +1,1 @@
+"""Lógica sin interfaz gráfica."""
